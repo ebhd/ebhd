@@ -1,13 +1,10 @@
-![Ebrahim Hdida — Systems, data & interfaces](assets/header.svg)
+# Hi, I'm Ebrahim 👋
 
-**Software Engineer · Monitoring & Analytics @ Atlas Copco**  
-Based in Antwerp, Belgium. I work on industrial monitoring software, measurement data and signal processing.
+Software Engineer in **Monitoring & Analytics at Atlas Copco**, based in Antwerp. I work on industrial monitoring, measurement data and signal processing.
 
-### What I build
+My focus: reliable backends, event-driven services and interactive web experiences, with an interest in graphics and performance.
 
-Reliable backends, event-driven services and interactive web experiences. I also explore graphics and performance with C/C++ and WebAssembly.
-
-`Java / Spring Boot` · `C / C++` · `C# / .NET` · `TypeScript / React` · `PostgreSQL` · `RabbitMQ` · `Docker`
+<img src="https://skillicons.dev/icons?i=java,spring,c,cpp,cs,dotnet,ts,react,postgres,rabbitmq,docker" alt="Java, Spring Boot, C, C++, C#, .NET, TypeScript, React, PostgreSQL, RabbitMQ and Docker" />
 
 ### Experience, briefly
 
@@ -19,4 +16,3 @@ Reliable backends, event-driven services and interactive web experiences. I also
 | **Skillz vzw** | Coding workshops & student mentoring |
 | **MSC** | IT internship |
 
-[LinkedIn ↗](https://www.linkedin.com/in/ebrahim-hdida/) · Explore my projects below ↓
