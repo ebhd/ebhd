@@ -1,6 +1,6 @@
 # Hi, I'm Ebrahim 👋
 
-Software Engineer in **Monitoring & Analytics at Atlas Copco**, based in Antwerp. I work on industrial monitoring, measurement data and signal processing.
+Software Engineer **Atlas Copco**, based in Antwerp. I work on industrial monitoring, measurement data and signal processing.
 
 My focus: reliable backends, event-driven services and interactive web experiences, with an interest in graphics and performance.
 
