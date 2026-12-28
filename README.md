@@ -1,8 +1,7 @@
-# Hi, I'm Ebrahim 👋
+# helllloo!
 
-Software Engineer **Atlas Copco**, based in Antwerp. I work on industrial monitoring, measurement data and signal processing.
-
-My focus: reliable backends, event-driven services and interactive web experiences, with an interest in graphics and performance.
+Software Engineer **Atlas Copco**, based in Antwerp. 
+3rd year KDGstudent
 
 <img src="https://skillicons.dev/icons?i=java,spring,c,cpp,cs,dotnet,ts,react,postgres,rabbitmq,docker" alt="Java, Spring Boot, C, C++, C#, .NET, TypeScript, React, PostgreSQL, RabbitMQ and Docker" />
 
@@ -12,7 +11,7 @@ My focus: reliable backends, event-driven services and interactive web experienc
 | :--- | :--- |
 | **Atlas Copco** · now | Software engineering for monitoring & analytics |
 | **F Care Systems** | ERP data integration & migration |
-| **Hex-Rays** | Software development internship |
+| **Hex-Rays** | security analyst |
 | **Skillz vzw** | Coding workshops & student mentoring |
 | **MSC** | IT internship |
 
